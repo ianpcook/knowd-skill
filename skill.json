@@ -1,0 +1,16 @@
+{
+  "name": "knowd",
+  "version": "1.0.0",
+  "description": "Personal knowledge base — save web pages and search them semantically. Multi-provider embeddings (OpenAI, Voyage, Cohere, Jina, Ollama).",
+  "author": "Ian Cook",
+  "license": "MIT",
+  "category": "knowledge",
+  "agents": ["claude-code", "openclaw"],
+  "requires": {
+    "bins": ["python3"],
+    "env": {
+      "oneOf": ["OPENAI_API_KEY", "VOYAGE_API_KEY", "COHERE_API_KEY", "JINA_API_KEY"]
+    }
+  },
+  "keywords": ["knowledge-base", "semantic-search", "embeddings", "bookmarks", "web-clipper"]
+}
